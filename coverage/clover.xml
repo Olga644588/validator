@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1781866814241" clover="3.2.0">
+  <project timestamp="1781866814242" name="All files">
+    <metrics statements="12" coveredstatements="12" conditionals="10" coveredconditionals="10" methods="1" coveredmethods="1" elements="23" coveredelements="23" complexity="0" loc="12" ncloc="12" packages="1" files="1" classes="1"/>
+    <file name="validator.js" path="C:\Оля\validator\src\validator.js">
+      <metrics statements="12" coveredstatements="12" conditionals="10" coveredconditionals="10" methods="1" coveredmethods="1"/>
+      <line num="3" count="27" type="cond" truecount="2" falsecount="0"/>
+      <line num="4" count="3" type="stmt"/>
+      <line num="7" count="24" type="stmt"/>
+      <line num="8" count="24" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="5" type="stmt"/>
+      <line num="12" count="19" type="cond" truecount="4" falsecount="0"/>
+      <line num="13" count="10" type="stmt"/>
+      <line num="16" count="9" type="stmt"/>
+      <line num="17" count="9" type="cond" truecount="2" falsecount="0"/>
+      <line num="18" count="2" type="stmt"/>
+      <line num="21" count="7" type="stmt"/>
+      <line num="25" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
